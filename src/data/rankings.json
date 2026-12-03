@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T15:22:30.627Z",
+  "fetchedAt": "2026-12-03T20:01:40.083Z",
   "artists": [
     {
       "name": "BTS",
@@ -27,7 +27,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 2,
-      "change": 13
+      "change": 0
     },
     {
       "name": "Stray Kids",
@@ -41,7 +41,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 3,
-      "change": 1
+      "change": 0
     },
     {
       "name": "SEVENTEEN",
@@ -55,7 +55,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 4,
-      "change": 13
+      "change": 0
     },
     {
       "name": "TWICE",
@@ -69,7 +69,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 5,
-      "change": 4
+      "change": 0
     },
     {
       "name": "ENHYPEN",
@@ -83,7 +83,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 6,
-      "change": -4
+      "change": 0
     },
     {
       "name": "TXT",
@@ -97,7 +97,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 7,
-      "change": 105
+      "change": 0
     },
     {
       "name": "LE SSERAFIM",
@@ -125,7 +125,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 9,
-      "change": -2
+      "change": 0
     },
     {
       "name": "IVE",
@@ -139,7 +139,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 10,
-      "change": 1
+      "change": 0
     },
     {
       "name": "aespa",
@@ -153,7 +153,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 11,
-      "change": -6
+      "change": 0
     },
     {
       "name": "NCT 127",
@@ -167,7 +167,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 12,
-      "change": 11
+      "change": 0
     },
     {
       "name": "NCT DREAM",
@@ -181,7 +181,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 13,
-      "change": 6
+      "change": 0
     },
     {
       "name": "EXO",
@@ -195,7 +195,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 14,
-      "change": 7
+      "change": 0
     },
     {
       "name": "ATEEZ",
@@ -209,7 +209,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 15,
-      "change": -9
+      "change": 0
     },
     {
       "name": "Red Velvet",
@@ -223,7 +223,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 16,
-      "change": -3
+      "change": 0
     },
     {
       "name": "(G)I-DLE",
@@ -237,7 +237,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 17,
-      "change": 63
+      "change": 0
     },
     {
       "name": "ITZY",
@@ -251,7 +251,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 18,
-      "change": 4
+      "change": 0
     },
     {
       "name": "SHINee",
@@ -265,7 +265,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 19,
-      "change": 6
+      "change": 0
     },
     {
       "name": "MAMAMOO",
@@ -279,7 +279,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 20,
-      "change": 20
+      "change": 0
     },
     {
       "name": "RIIZE",
@@ -293,7 +293,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 21,
-      "change": 7
+      "change": 0
     },
     {
       "name": "BOYNEXTDOOR",
@@ -307,7 +307,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 22,
-      "change": -4
+      "change": 0
     },
     {
       "name": "BABYMONSTER",
@@ -321,7 +321,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 23,
-      "change": -3
+      "change": 0
     },
     {
       "name": "NMIXX",
@@ -335,7 +335,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 24,
-      "change": -10
+      "change": 0
     },
     {
       "name": "tripleS",
@@ -349,7 +349,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 25,
-      "change": -9
+      "change": 0
     },
     {
       "name": "ZEROBASEONE",
@@ -363,7 +363,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 26,
-      "change": 3
+      "change": 0
     },
     {
       "name": "ILLIT",
@@ -377,7 +377,7 @@
       "genre": "kpop",
       "topTracks": [],
       "rank": 27,
-      "change": -24
+      "change": 0
     },
     {
       "name": "Snow Man",
@@ -391,7 +391,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 28,
-      "change": 38
+      "change": 0
     },
     {
       "name": "なにわ男子",
@@ -405,7 +405,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 29,
-      "change": 88
+      "change": 0
     },
     {
       "name": "SixTONES",
@@ -419,7 +419,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 30,
-      "change": 31
+      "change": 0
     },
     {
       "name": "King & Prince",
@@ -433,7 +433,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 31,
-      "change": 64
+      "change": 0
     },
     {
       "name": "ME:I",
@@ -447,7 +447,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 32,
-      "change": 22
+      "change": 0
     },
     {
       "name": "BE:FIRST",
@@ -461,7 +461,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 33,
-      "change": 48
+      "change": 0
     },
     {
       "name": "INI",
@@ -475,7 +475,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 34,
-      "change": 54
+      "change": 0
     },
     {
       "name": "JO1",
@@ -489,7 +489,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 35,
-      "change": 29
+      "change": 0
     },
     {
       "name": "乃木坂46",
@@ -503,7 +503,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 36,
-      "change": 61
+      "change": 0
     },
     {
       "name": "櫻坂46",
@@ -517,7 +517,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 37,
-      "change": 54
+      "change": 0
     },
     {
       "name": "日向坂46",
@@ -531,7 +531,7 @@
       "genre": "jpop-idol",
       "topTracks": [],
       "rank": 38,
-      "change": 70
+      "change": 0
     },
     {
       "name": "DECO*27",
@@ -545,7 +545,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 39,
-      "change": -12
+      "change": 0
     },
     {
       "name": "Ayase",
@@ -559,7 +559,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 40,
-      "change": 42
+      "change": 0
     },
     {
       "name": "Kanaria",
@@ -587,7 +587,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 42,
-      "change": 8
+      "change": 0
     },
     {
       "name": "ピノキオピー",
@@ -601,7 +601,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 43,
-      "change": 58
+      "change": 0
     },
     {
       "name": "稲葉曇",
@@ -615,7 +615,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 44,
-      "change": 3
+      "change": 0
     },
     {
       "name": "柊キライ",
@@ -629,7 +629,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 45,
-      "change": 53
+      "change": 0
     },
     {
       "name": "いよわ",
@@ -643,7 +643,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 46,
-      "change": 31
+      "change": 0
     },
     {
       "name": "Omoi",
@@ -657,7 +657,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 47,
-      "change": 28
+      "change": 0
     },
     {
       "name": "Chinozo",
@@ -671,7 +671,7 @@
       "genre": "vocaloid",
       "topTracks": [],
       "rank": 48,
-      "change": 17
+      "change": 0
     },
     {
       "name": "Ado",
@@ -685,7 +685,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 49,
-      "change": -39
+      "change": 0
     },
     {
       "name": "YOASOBI",
@@ -699,7 +699,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 50,
-      "change": -24
+      "change": 0
     },
     {
       "name": "米津玄師",
@@ -713,7 +713,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 51,
-      "change": 9
+      "change": 0
     },
     {
       "name": "tuki.",
@@ -727,7 +727,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 52,
-      "change": 10
+      "change": 0
     },
     {
       "name": "藤井 風",
@@ -741,7 +741,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 53,
-      "change": 17
+      "change": 0
     },
     {
       "name": "Aimer",
@@ -755,7 +755,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 54,
-      "change": -16
+      "change": 0
     },
     {
       "name": "Vaundy",
@@ -769,7 +769,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 55,
-      "change": -16
+      "change": 0
     },
     {
       "name": "imase",
@@ -783,7 +783,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 56,
-      "change": -4
+      "change": 0
     },
     {
       "name": "あいみょん",
@@ -797,7 +797,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 57,
-      "change": 29
+      "change": 0
     },
     {
       "name": "milet",
@@ -811,7 +811,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 58,
-      "change": -5
+      "change": 0
     },
     {
       "name": "新しい学校のリーダーズ",
@@ -825,7 +825,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 59,
-      "change": 52
+      "change": 0
     },
     {
       "name": "優里",
@@ -839,7 +839,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 60,
-      "change": 50
+      "change": 0
     },
     {
       "name": "Mrs. GREEN APPLE",
@@ -853,7 +853,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 61,
-      "change": -27
+      "change": 0
     },
     {
       "name": "Official髭男dism",
@@ -867,7 +867,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 62,
-      "change": 12
+      "change": 0
     },
     {
       "name": "King Gnu",
@@ -881,7 +881,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 63,
-      "change": -33
+      "change": 0
     },
     {
       "name": "back number",
@@ -895,7 +895,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 64,
-      "change": -21
+      "change": 0
     },
     {
       "name": "BUMP OF CHICKEN",
@@ -909,7 +909,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 65,
-      "change": -14
+      "change": 0
     },
     {
       "name": "RADWIMPS",
@@ -923,7 +923,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 66,
-      "change": -34
+      "change": 0
     },
     {
       "name": "ONE OK ROCK",
@@ -937,7 +937,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 67,
-      "change": -31
+      "change": 0
     },
     {
       "name": "マカロニえんぴつ",
@@ -951,7 +951,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 68,
-      "change": 11
+      "change": 0
     },
     {
       "name": "Saucy Dog",
@@ -965,7 +965,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 69,
-      "change": 21
+      "change": 0
     },
     {
       "name": "ASIAN KUNG-FU GENERATION",
@@ -979,7 +979,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 70,
-      "change": -33
+      "change": 0
     },
     {
       "name": "Creepy Nuts",
@@ -993,7 +993,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 71,
-      "change": -38
+      "change": 0
     },
     {
       "name": "BAD HOP",
@@ -1007,7 +1007,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 72,
-      "change": 35
+      "change": 0
     },
     {
       "name": "ZORN",
@@ -1021,7 +1021,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 73,
-      "change": 32
+      "change": 0
     },
     {
       "name": "LiSA",
@@ -1035,7 +1035,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 74,
-      "change": -62
+      "change": 0
     },
     {
       "name": "KOHH",
@@ -1049,7 +1049,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 75,
-      "change": 41
+      "change": 0
     },
     {
       "name": "Awich",
@@ -1063,7 +1063,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 76,
-      "change": 24
+      "change": 0
     },
     {
       "name": "JP THE WAVY",
@@ -1077,7 +1077,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 77,
-      "change": 41
+      "change": 0
     },
     {
       "name": "LEX",
@@ -1091,7 +1091,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 78,
-      "change": -11
+      "change": 0
     },
     {
       "name": "般若",
@@ -1105,7 +1105,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 79,
-      "change": 42
+      "change": 0
     },
     {
       "name": "PUNPEE",
@@ -1119,7 +1119,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 80,
-      "change": 29
+      "change": 0
     },
     {
       "name": "¥ellow Bucks",
@@ -1133,7 +1133,7 @@
       "genre": "hiphop",
       "topTracks": [],
       "rank": 81,
-      "change": 32
+      "change": 0
     },
     {
       "name": "Linked Horizon",
@@ -1147,7 +1147,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 82,
-      "change": -37
+      "change": 0
     },
     {
       "name": "ReoNa",
@@ -1161,7 +1161,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 83,
-      "change": -28
+      "change": 0
     },
     {
       "name": "藍井エイル",
@@ -1175,7 +1175,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 84,
-      "change": 22
+      "change": 0
     },
     {
       "name": "ClariS",
@@ -1189,7 +1189,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 85,
-      "change": -26
+      "change": 0
     },
     {
       "name": "fripSide",
@@ -1203,7 +1203,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 86,
-      "change": -13
+      "change": 0
     },
     {
       "name": "MYTH & ROID",
@@ -1217,7 +1217,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 87,
-      "change": -52
+      "change": 0
     },
     {
       "name": "TRUE",
@@ -1231,7 +1231,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 88,
-      "change": -4
+      "change": 0
     },
     {
       "name": "Roselia",
@@ -1245,7 +1245,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 89,
-      "change": -40
+      "change": 0
     },
     {
       "name": "Morfonica",
@@ -1259,7 +1259,7 @@
       "genre": "anime",
       "topTracks": [],
       "rank": 90,
-      "change": -7
+      "change": 0
     },
     {
       "name": "Eve",
@@ -1273,7 +1273,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 91,
-      "change": -67
+      "change": 0
     },
     {
       "name": "キタニタツヤ",
@@ -1287,7 +1287,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 92,
-      "change": -20
+      "change": 0
     },
     {
       "name": "Reol",
@@ -1301,7 +1301,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 93,
-      "change": -47
+      "change": 0
     },
     {
       "name": "神山羊",
@@ -1315,7 +1315,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 94,
-      "change": 26
+      "change": 0
     },
     {
       "name": "なとり",
@@ -1329,7 +1329,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 95,
-      "change": -19
+      "change": 0
     },
     {
       "name": "鈴木雅之",
@@ -1343,7 +1343,7 @@
       "genre": "singer",
       "topTracks": [],
       "rank": 96,
-      "change": 23
+      "change": 0
     },
     {
       "name": "TK from 凛として時雨",
@@ -1357,7 +1357,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 97,
-      "change": 6
+      "change": 0
     },
     {
       "name": "ELLEGARDEN",
@@ -1371,7 +1371,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 98,
-      "change": -20
+      "change": 0
     },
     {
       "name": "10-FEET",
@@ -1385,7 +1385,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 99,
-      "change": -6
+      "change": 0
     },
     {
       "name": "My Hair is Bad",
@@ -1399,7 +1399,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 100,
-      "change": -13
+      "change": 0
     },
     {
       "name": "UNISON SQUARE GARDEN",
@@ -1413,7 +1413,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 101,
-      "change": -33
+      "change": 0
     },
     {
       "name": "sumika",
@@ -1427,7 +1427,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 102,
-      "change": -31
+      "change": 0
     },
     {
       "name": "ずっと真夜中でいいのに。",
@@ -1441,7 +1441,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 103,
-      "change": -40
+      "change": 0
     },
     {
       "name": "ヨルシカ",
@@ -1455,7 +1455,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 104,
-      "change": -73
+      "change": 0
     },
     {
       "name": "緑黄色社会",
@@ -1469,7 +1469,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 105,
-      "change": -16
+      "change": 0
     },
     {
       "name": "女王蜂",
@@ -1483,7 +1483,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 106,
-      "change": 9
+      "change": 0
     },
     {
       "name": "millennium parade",
@@ -1497,7 +1497,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 107,
-      "change": -11
+      "change": 0
     },
     {
       "name": "DISH//",
@@ -1511,7 +1511,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 108,
-      "change": -16
+      "change": 0
     },
     {
       "name": "Nulbarich",
@@ -1525,7 +1525,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 109,
-      "change": 5
+      "change": 0
     },
     {
       "name": "WANIMA",
@@ -1539,7 +1539,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 110,
-      "change": -25
+      "change": 0
     },
     {
       "name": "04 Limited Sazabys",
@@ -1553,7 +1553,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 111,
-      "change": -9
+      "change": 0
     },
     {
       "name": "SUPER BEAVER",
@@ -1567,7 +1567,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 112,
-      "change": -18
+      "change": 0
     },
     {
       "name": "マキシマム ザ ホルモン",
@@ -1581,7 +1581,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 113,
-      "change": -9
+      "change": 0
     },
     {
       "name": "Fear, and Loathing in Las Vegas",
@@ -1595,7 +1595,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 114,
-      "change": -45
+      "change": 0
     },
     {
       "name": "MAN WITH A MISSION",
@@ -1609,7 +1609,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 115,
-      "change": -59
+      "change": 0
     },
     {
       "name": "THE ORAL CIGARETTES",
@@ -1623,7 +1623,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 116,
-      "change": -72
+      "change": 0
     },
     {
       "name": "UVERworld",
@@ -1637,7 +1637,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 117,
-      "change": -59
+      "change": 0
     },
     {
       "name": "FLOW",
@@ -1651,7 +1651,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 118,
-      "change": -70
+      "change": 0
     },
     {
       "name": "SiM",
@@ -1665,7 +1665,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 119,
-      "change": -77
+      "change": 0
     },
     {
       "name": "coldrain",
@@ -1679,7 +1679,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 120,
-      "change": -63
+      "change": 0
     },
     {
       "name": "PENGUIN RESEARCH",
@@ -1693,7 +1693,7 @@
       "genre": "band",
       "topTracks": [],
       "rank": 121,
-      "change": -22
+      "change": 0
     }
   ]
 }
